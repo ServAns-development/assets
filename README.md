@@ -1,6 +1,6 @@
 # ServAns assets
 
-![ServAns banner](png/banner.png)
+![ServAns banner](png/banner_background.png)
 
 [![License: brand assets](https://img.shields.io/badge/license-brand%20assets-lightgrey.svg)](LICENSE)
 
