@@ -1,5 +1,9 @@
 # ServAns assets
 
+![ServAns banner](png/banner.png)
+
+[![License: brand assets](https://img.shields.io/badge/license-brand%20assets-lightgrey.svg)](LICENSE)
+
 Brand files for ServAns: the logo, icon and banner variants, plus the teaser videos used on the
 website and in release posts.
 
@@ -42,7 +46,7 @@ page embeds three of the teasers from the ServAns YouTube channel.
 ServAns is a project identity, not a generic icon pack. If you fork the code and run your own public
 instance, use your own name and artwork so users do not confuse it with the official service. You can
 keep the files in this repository for local development, but do not present a fork as the official
-ServAns project.
+ServAns project. The exact terms are in [LICENSE](LICENSE).
 
 If you contribute new assets, add both the SVG source and a PNG export where useful, keep the existing
 file names, and mention what changed in the pull request.
